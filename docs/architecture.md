@@ -358,4 +358,4 @@ Docker Compose is the default. Dokploy and Swarm are acceptable for a single-nod
 - Enterprise identity provider integration.
 - Multi-tenant admin delegation.
 
-See [PLAN-implementation.md](https://github.com/PascalAI2024/kintunnel/blob/main/PLAN-implementation.md) for the full Phase 1 / Phase 2 implementation plan and [PLAN.md](https://github.com/PascalAI2024/kintunnel/blob/main/PLAN.md) for the project-wide status board.
+Phase 1 and Phase 2 scope are tracked in the project issues.
