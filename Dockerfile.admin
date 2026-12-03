@@ -21,7 +21,7 @@ ENV NODE_ENV=production \
     KINTUNNEL_ENGINE_URL=http://engine:9090
 
 RUN apt-get update \
-    && apt-get install -y --no-install-recommends libc-bin libc6 libcap2 libsystemd0 libudev1 curl \
+    && apt-get upgrade -y --no-install-recommends \n    && apt-get install -y --no-install-recommends libc-bin libc6 libcap2 libsystemd0 libudev1 curl \
     && rm -rf /var/lib/apt/lists/*
 
 COPY package.json package-lock.json ./
